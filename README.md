@@ -103,4 +103,4 @@ Sí, solo ejecuta 12 consultas GET de solo lectura sin payloads agresivos.
 
 Distribuido bajo la Licencia MIT. Consulte [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
